@@ -17,6 +17,13 @@ cd flower-cnn-inference-api
 uv sync --locked
 ```
 
+## Development
+
+```bash
+uv run pre-commit install  # run lint, format and type checks on every commit
+./scripts/check.sh         # run all checks, as CI does
+```
+
 ## Model limitations
 
 - The model knows only two classes. Any image, even one without a flower, is
