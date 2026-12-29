@@ -1,0 +1,21 @@
+{
+  "model_version": "1.0.0",
+  "onnx_opset": 18,
+  "files": [
+    {
+      "name": "best_model.onnx",
+      "size_bytes": 16461047,
+      "sha256": "ac533839975012b1bbca7f6cddc126ca31541595a1d98082482c4644fa49831c"
+    },
+    {
+      "name": "onnx_report.json",
+      "size_bytes": 1057,
+      "sha256": "73e279bb30c58aecafd4b9a5a7f0833d2c9e93f5b1f00469c3dc5806d6629a4c"
+    },
+    {
+      "name": "serving_config.json",
+      "size_bytes": 214,
+      "sha256": "2762265f13172116736cffb480a843de1ed7bb3e1590a163a6d592e56658fbba"
+    }
+  ]
+}
