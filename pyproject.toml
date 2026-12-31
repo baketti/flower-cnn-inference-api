@@ -6,7 +6,9 @@ readme = "README.md"
 requires-python = ">=3.13,<3.14"
 dependencies = [
     "numpy>=2.6.0",
+    "onnxruntime>=1.32.0",
     "pillow>=13.0.0",
+    "pydantic>=2.14.4",
 ]
 
 [build-system]
@@ -19,6 +21,7 @@ module-name = "flower_inference"
 [dependency-groups]
 dev = [
     "mypy>=2.5.0",
+    "onnx>=1.24.0",
     "pre-commit>=4.7.0",
     "pytest>=9.2.0",
     "pytest-cov>=7.1.0",
@@ -42,6 +45,10 @@ select = [
 [tool.mypy]
 strict = true
 files = ["src", "tests"]
+
+[[tool.mypy.overrides]]
+module = "onnxruntime" # ships without type information
+ignore_missing_imports = true
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]
