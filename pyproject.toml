@@ -4,7 +4,10 @@ version = "0.1.0"
 description = "HTTP inference API that classifies flower images as daisy or dandelion."
 readme = "README.md"
 requires-python = ">=3.13,<3.14"
-dependencies = []
+dependencies = [
+    "numpy>=2.6.0",
+    "pillow>=13.0.0",
+]
 
 [build-system]
 requires = ["uv_build>=0.8.15,<0.9"]
